@@ -1,7 +1,6 @@
 # HashCrack-Pro
 
-**HashCrack-Pro** is a command-line tool for educational password hash cracking.  
-It supports multiple attack modes — dictionary, rule-based, and brute-force — with features like salted hashes, PBKDF2 iterations, and parallel CPU processing.  
+**HashCrack-Pro** is a command-line tool for educational password hash cracking. It supports multiple attack modes — dictionary, rule-based, and brute-force — with features like salted hashes, PBKDF2 iterations, and parallel CPU processing.  
 
 > ⚠️ Please use responsibly and only on hashes you have explicit permission to test.
 
