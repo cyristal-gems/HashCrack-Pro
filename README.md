@@ -12,25 +12,6 @@ Once installed, you can run the tool directly from the command line.
 python HashCrack-Pro.py --hash-file targets.txt --dict wordlist.txt
 ```
 
-### Examples
-
-**1. Crack a simple MD5 hash with a wordlist**
-```bash
-python HashCrack-Pro.py --hash 5d41402abc4b2a76b9719d911017c592   --algorithm md5 --dict wordlist.txt
-```
-
-**2. Crack using a file of hashes**
-```bash
-python HashCrack-Pro.py --hash-file targets.txt --dict wordlist.txt
-```
-
-**3. Brute-force lowercase passwords (1–5 chars)**
-```bash
-python HashCrack-Pro.py --hash 5d41402abc4b2a76b9719d911017c592   --algorithm md5 --bruteforce --charset lower --min-len 1 --max-len 5
-```
-
-> ⚠️ **Important:** Use this tool only on hashes you own or have explicit permission to test. It is intended for learning and ethical security research.
-
 ## 📌 Installation & Dependencies
 **HashCrack-Pro** is built using only the Python standard library — **no external packages are required**.  
 If you later want to extend the tool (e.g., add support for bcrypt or Argon2), you can add those libraries to the `requirements.txt` file and install them with:
